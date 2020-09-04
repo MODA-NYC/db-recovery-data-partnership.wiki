@@ -3,5 +3,5 @@ When creating a new data pipeline conform to the established naming convention a
 **Geographic attributes**
 
 | Field name | Data type | Output example | Description |
-| :------------- |:-------------:| -----|-----|
+| :-------------: |:-------------:| :-----:|:-----|
 | zipcode | `text` | 10011 | The five digit zip code |
