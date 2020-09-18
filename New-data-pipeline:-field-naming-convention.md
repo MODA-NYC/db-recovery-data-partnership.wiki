@@ -32,4 +32,4 @@ Note: If a file is NYC-specific and contains information at the county level or 
 | Field name | Data type | Output example | Description |
 | :-------------: |:-------------:| :-----:|:-----|
 | income | `text` | $25,001-$50,000 | Binned income levels |
-| pct* | `numeric` | 40 | Percentage/rates of some attribute, in whole digits rounded to the nearest percentage point |
+| pct* | `numeric` | 30.22 | Percentage/rates of some attribute, in whole digits rounded to two decimal points |
